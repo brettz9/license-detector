@@ -142,8 +142,11 @@ npm run zip:chrome
 npm run zip:firefox
 ```
 
-(The manifest itself is the same for both; the two zips differ only in
-name — `browser_specific_settings` is simply ignored by Chrome.)
+(The checked-in manifest declares both `background.service_worker` and
+`background.scripts` so it loads unpacked in either browser; each zip's
+manifest keeps only the background key that browser supports, and the
+Chrome zip also omits `browser_specific_settings`. `.DS_Store` files are
+excluded.)
 
 ## Limitations
 
