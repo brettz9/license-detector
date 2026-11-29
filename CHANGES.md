@@ -1,5 +1,9 @@
 # CHANGES for license-detector
 
+## 0.1.6
+
+- fix: drop requirement for unused tabs and scripting permissions
+
 ## 0.1.5
 
 - fix: handle whitespace after IDs
