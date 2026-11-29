@@ -140,10 +140,11 @@ export function guessSpdxFromLabel (nameOrUrl) {
 /**
  * Classifies a normalized SPDX identifier (or best-guess name) into one of
  * `license-types`' categories.
- * @param {string|null} spdxId
+ * @param {string|null} rawSpdxId
  * @returns {Promise<string>} category name, e.g. "permissive", "missing"
  */
-export async function classify (spdxId) {
+export async function classify (rawSpdxId) {
+  const spdxId = rawSpdxId?.trim();
   if (!spdxId) {
     return 'missing';
   }

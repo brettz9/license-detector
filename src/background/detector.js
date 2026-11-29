@@ -30,7 +30,7 @@
  * documented text conventions that any tool is free to implement.
  */
 
-const SPDX_TAG = /SPDX-License-Identifier:\s*(?<id>[^\r\n*]+)/iv;
+const SPDX_TAG = /SPDX-License-Identifier:\s*(?<id>[^\r\n*\\"'`<>]+)/iv;
 const LICENSE_TAG = /@license\s+(?<url>\S+)/iv;
 const LICSTART_BLOCK = /@licstart(?<body>[\s\S]*?)@licend/iv;
 

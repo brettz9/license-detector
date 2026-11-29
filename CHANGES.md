@@ -1,5 +1,9 @@
 # CHANGES for license-detector
 
+## 0.1.5
+
+- fix: handle whitespace after IDs
+
 ## 0.1.4
 
 - fix: update license-types (recognizing more LGPL/GPL variants)
